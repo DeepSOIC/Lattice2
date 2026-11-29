@@ -3,6 +3,7 @@ import lattice2ShapeInfoFeature as ShapeInfoFeature
 import CompoundFilter2          as CompoundFilter
 import FuseCompound2            as FuseCompound    
 import lattice2MultiCut         as MultiCut
+import lattice2MultiFuse        as MultiFuse
 import lattice2Downgrade        as Downgrade 
 import lattice2BoundBox         as BoundBox   
 import lattice2ShapeString      as ShapeString

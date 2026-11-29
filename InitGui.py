@@ -84,7 +84,7 @@ class Lattice2Workbench (Workbench):
             + Lattice2.CompoundFeatures.SubLink.exportedCommands
             + Lattice2.CompoundFeatures.MakeCompound.exportedCommands
             + Lattice2.CompoundFeatures.CompoundFilter.exportedCommands
-            + Lattice2.CompoundFeatures.FuseCompound.exportedCommands        
+            + Lattice2.CompoundFeatures.MultiFuse.exportedCommands
             + Lattice2.CompoundFeatures.MultiCut.exportedCommands
             + Lattice2.CompoundFeatures.Slice.exportedCommands        
             + Lattice2.CompoundFeatures.BoundBox.exportedCommands
