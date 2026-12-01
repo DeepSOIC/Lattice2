@@ -38,9 +38,9 @@ This can sometimes be more reliable and faster than fusing the array together fi
 as it doesn't have to search for all intersections between array items, \
 only for those that are actually imprinted into the shape being cut.
 
-Only the top level compound is iterated over. \
+Only the top level compound of Tool is iterated over. \
 Nested compounds are assumed to have no intersections within. \
-If that is not the case, use 'Downgrade to Leaves' command do flatten the compound structure.\
+If that is not the case, use 'Downgrade to Leaves' command to flatten the compound structure.\
 """
 
 def makeMultiCut(name):
