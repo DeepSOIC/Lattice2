@@ -73,7 +73,7 @@ def traverseCompound(compound, traversal):
         return compound.childShapes()
     elif traversal == 'Compound leaves':
         import lattice2CompoundExplorer as LCE
-        return LCE.allLeaves(compound)
+        return LCE.AllLeaves(compound)
 
 element_extractors = {
     "Vertex": (lambda sh: sh.Vertexes),
