@@ -102,7 +102,7 @@ class ViewProviderMultiFuse:
         vobj.Proxy = self
 
     def getIcon(self):
-        return getIconPath("Lattice2_FuseCompound.svg")
+        return getIconPath("Lattice2_MultiFuse.svg")
 
     def attach(self, vobj):
         self.ViewObject = vobj
@@ -159,7 +159,7 @@ def CreateMultiFuse(name):
 class CommandMultiFuse:
     "Command to create MultiFuse feature"
     def GetResources(self):
-        return {'Pixmap'  : getIconPath("Lattice2_FuseCompound.svg"),
+        return {'Pixmap'  : getIconPath("Lattice2_MultiFuse.svg"),
                 'MenuText': "Multi fuse",
                 'Accel': "",
                 'ToolTip': "Fuse an array of (possibly intersecting) shapes one by one, optionally onto a base shape. Select Base (optional), then Tool, first."}
