@@ -36,13 +36,15 @@ To use, select Base (optional), then Tool, and invoke MultiFuse.
 Lattice2 MultiFuse fuses each element of an array to the base shape, one by one. \
 The main reason to use this instead of Part Union is if you have problematic \
 intersections within the array, that will be eliminated if the fusion is done \
-sequentially (for example, all these intersections are within Base solid).
+sequentially (for example, all these intersections are within Base solid). 
+
+Lattice2 MultiFuse is likely somewhat slower than Part Union.
 
 If Base is not set, the first element of Tool serves as the starting shape.
 
-Only the top level compound is iterated over. \
+Only the top level compound of Tool is iterated over. \
 Nested compounds are assumed to have no intersections within. \
-If that is not the case, use 'Downgrade to Leaves' command do flatten the compound structure.\
+If that is not the case, use 'Downgrade to Leaves' command to flatten the compound structure.\
 """
 
 def makeMultiFuse(name):
